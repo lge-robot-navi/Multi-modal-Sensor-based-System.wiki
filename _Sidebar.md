@@ -3,7 +3,7 @@
 요구사항
 
 설계도
-* [상세 설계도]()
+* [상세 설계도](https://github.com/lge-robot-navi/Multi-modal-Sensor-based-System/wiki/%EC%83%81%EC%84%B8-%EC%84%A4%EA%B3%84%EB%8F%84)
 
 코드
 * 정적분석 
