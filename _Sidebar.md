@@ -6,5 +6,8 @@
 * [상세 설계도]()
 
 코드
-* 정적분석
-  * [2019_06_07](https://github.com/lge-robot-navi/Multi-modal-Sensor-based-System/wiki/%EC%BD%94%EB%93%9C-%EC%A0%95%EC%A0%81%EB%B6%84%EC%84%9D_Python_2019_06_07)
+* 정적분석 
+  * Python
+    * [2019_06_07](https://github.com/lge-robot-navi/Multi-modal-Sensor-based-System/wiki/%EC%BD%94%EB%93%9C-%EC%A0%95%EC%A0%81%EB%B6%84%EC%84%9D_Python_2019_06_07)
+  * C++
+    * [2019_06_07]()
