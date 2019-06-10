@@ -7,4 +7,4 @@
 
 코드
 * 정적분석
-  * [2019_06_07]()
+  * [2019_06_07](https://github.com/lge-robot-navi/Multi-modal-Sensor-based-System/wiki/%EC%BD%94%EB%93%9C-%EC%A0%95%EC%A0%81%EB%B6%84%EC%84%9D_2019_06_07)
