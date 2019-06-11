@@ -1,9 +1,11 @@
 Welcome to the Multi-modal-Sensor-based-System wiki!
 
 
-# 참여기관(책임자) 
-* 한국로봇융합연구원 최영호 본부장 (rockboy@kiro.re.kr)
+# 참여기관
 * ![](http://www.kiro.re.kr/images/common/top/img_logo.png)
+* 최영호 본부장 (rockboy@kiro.re.kr)
+* (uty@kiro.re.kr)
+
 
 # 목표
 * 멀티모달 센서 시스템의 Stabilizing 및 방수/방진/방열 성능 개선
