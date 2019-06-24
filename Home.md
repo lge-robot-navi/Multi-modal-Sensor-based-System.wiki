@@ -4,7 +4,7 @@ Welcome to the Multi-modal-Sensor-based-System wiki!
 # 참여기관
 * ![](http://www.kiro.re.kr/images/common/top/img_logo.png)
 * 최영호 본부장 (rockboy@kiro.re.kr)
-* (uty@kiro.re.kr)
+* 엄태영 (uty@kiro.re.kr)
 
 
 # 목표
